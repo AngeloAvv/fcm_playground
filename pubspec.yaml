@@ -20,7 +20,7 @@ dependencies:
   drift: ^2.35.4
   drift_flutter: ^0.3.1
   file_picker: ^12.3.0
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   flutter_essentials_kit: ^2.9.1
   flutter_launch_arguments: ^1.1.0
   freezed_annotation: ^3.1.0
