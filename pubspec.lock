@@ -458,10 +458,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_launch_arguments
-      sha256: "019fcaa26c5eed5ae476ab33f437d4ce013dfacd4064dcac43cac7ff8b8feb68"
+      sha256: "730b2ffee42788579748755734bdc0de535a576c059060a9b114e79a9c75197e"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.0"
+    version: "1.2.0"
   flutter_lints:
     dependency: "direct dev"
     description:
