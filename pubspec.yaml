@@ -29,7 +29,7 @@ dependencies:
   http: ^1.6.0
   intl: any
   pine: ^1.0.4
-  provider: ^6.1.5+1
+  provider: ^6.1.6
   reactive_forms: ^18.2.2
   rxdart: ^0.28.0
   shared_preferences: ^2.5.6
